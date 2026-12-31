@@ -28,11 +28,13 @@
     align-items: center;
         }
 
-        .logo {
-            font-size: 30px;
-            font-weight: bold;
-            letter-spacing: 4px;
-        }
+.logo {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 32px;
+    font-weight: 500;
+    letter-spacing: 5px;
+    color: #F7F6F2;
+}
 
         main {
             text-align: center;
@@ -85,13 +87,20 @@
 <header>
     <div class="logo">HOSVIRA</div>
     
-    <nav>
-    <a href="#home">HOME</a>
-    <a href="#about">ABOUT US</a>
-    <a href="#products">PRODUCTS</a>
-    <a href="#solutions">SOLUTIONS</a>
-    <a href="#contact">CONTACT</a>
-</nav>
+nav a {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    color: #F7F6F2;
+    text-decoration: none;
+    margin-left: 30px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #D9C69D;
+}
 </header>
 
 <main id="home">
