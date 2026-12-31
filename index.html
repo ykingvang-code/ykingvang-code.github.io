@@ -8,7 +8,7 @@
   <title>HOSVIRA — Elevated Hotel Bedding &amp; Hospitality Textiles</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   
   <style>
     :root{--navy:#09172D;--ivory:#F7F6F2;--slate:#34445A;--grey:#D9DDE3;--gold:#D9C69D;--white:#fff;--serif:'Bodoni Moda',Georgia,serif;--sans:'Inter',Arial,sans-serif;--page:min(1240px,calc(100% - 9vw))}
@@ -34,97 +34,111 @@
     @media(max-width:560px){:root{--page:calc(100% - 36px)}.wordmark{font-size:23px;letter-spacing:.16em}.hero{min-height:650px}.hero-content{padding:135px 0 90px}.hero h1{font-size:clamp(53px,15vw,72px)}.hero-copy{font-size:13px}.hero-side-note{display:none}.intro,.solutions{padding:78px 0}.intro-visual img{height:330px}.heading-row{display:block}.heading-row .copy{margin-top:17px}.products,.signature{padding:78px 0}.product-grid{grid-template-columns:1fr}.product-photo{aspect-ratio:1.25}.gallery{grid-template-columns:1fr}.gallery figure:first-child{grid-column:auto;min-height:280px}.gallery figure{min-height:260px}.solutions-photo{height:340px}.solution-list,.process-grid{grid-template-columns:1fr}.process{padding:76px 0}.contact{padding:78px 0}.footer-row{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap}}
  
 /* =====================================
-   HOSVIRA - DESIGN REFINEMENT
-   International Luxury Hospitality
+   HOSVIRA — TYPOGRAPHY + HERO REFINEMENT
+   Bodoni Moda + Inter
 ===================================== */
-
-/* 1. Typography */
 :root {
-  --serif: 'Cormorant Garamond', Georgia, serif;
-  --sans: 'Manrope', Arial, sans-serif;
+  --serif: 'Bodoni Moda', Georgia, serif;
+  --sans: 'Inter', Arial, sans-serif;
 }
 
-/* 2. Brand Logo */
+/* Brand wordmark */
 .wordmark {
   font-family: var(--serif);
-  font-size: 42px;
-  font-weight: 500;
-  letter-spacing: 0.13em;
+  font-size: 38px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
   line-height: 1;
 }
 
-/* 3. Navigation */
+/* Navigation */
 .nav a {
   font-family: var(--sans);
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.10em;
 }
 
-/* 4. Hero Background Image */
+/* Main and section headings */
+.hero h1 {
+  font-family: var(--serif);
+  font-size: clamp(64px, 7vw, 96px);
+  font-weight: 600;
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+}
+.section-title {
+  font-family: var(--serif);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+.product-info h3 {
+  font-family: var(--serif);
+  font-weight: 600;
+}
+
+/* Supporting text and buttons */
+body, .hero-copy, .copy, .solution p, .process-card p {
+  font-family: var(--sans);
+}
+.hero-copy {
+  font-size: 15px;
+  max-width: 510px;
+  margin-bottom: 35px;
+  color: rgba(247,246,242,0.9);
+}
+.btn {
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  min-height: 52px;
+  padding: 0 27px;
+}
+
+/* Hero image and overlay */
 .hero-photo {
-  left: 10%;
-  right: 0;
-  width: 90%;
+  inset: 0;
+  width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center 48%;
+  opacity: 0.92;
+}
+.hero:after {
+  background:
+    linear-gradient(90deg,
+      rgba(9,23,45,0.96) 0%,
+      rgba(9,23,45,0.82) 28%,
+      rgba(9,23,45,0.42) 58%,
+      rgba(9,23,45,0.08) 100%),
+    linear-gradient(0deg, rgba(9,23,45,0.28), transparent 45%);
+}
+.hero-content { max-width: 700px; }
+.hero h1 { margin-bottom: 26px; }
+.hero-actions { gap: 15px; }
+.hero-side-note {
+  font-size: 10px;
+  color: rgba(247,246,242,0.8);
 }
 
-/* 5. Hero Main Heading */
-.hero h1 {
-  font-family: var(--serif);
-  font-size: clamp(66px, 6.2vw, 92px);
-  font-weight: 500;
-  line-height: 0.94;
-  letter-spacing: -0.035em;
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .wordmark { font-size: 32px; }
+  .nav a { font-size: 12px; }
+  .hero-photo { left: 0; width: 100%; opacity: 0.58; }
+  .hero:after {
+    background:
+      linear-gradient(90deg, rgba(9,23,45,0.97), rgba(9,23,45,0.56)),
+      linear-gradient(0deg, rgba(9,23,45,0.4), transparent);
+  }
+  .hero h1 { font-size: clamp(58px, 9vw, 82px); }
 }
-
-/* 6. Hero Description */
-.hero-copy {
-  font-family: var(--sans);
-  font-size: 15px;
-  line-height: 1.9;
-  font-weight: 400;
-}
-
-/* 7. Buttons */
-.btn {
-  font-family: var(--sans);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.10em;
-  padding: 17px 25px;
-  min-height: 48px;
-}
-
-/* 8. Mobile Adaptation */
-@media (max-width: 768px) {
-  .wordmark {
-    font-size: 32px;
-  }
-
-  .nav a {
-    font-size: 11px;
-  }
-
-  .hero-photo {
-    left: 0;
-    width: 100%;
-  }
-
-  .hero h1 {
-    font-size: clamp(52px, 12vw, 68px);
-  }
-
-  .hero-copy {
-    font-size: 14px;
-  }
-
-  .btn {
-    font-size: 10px;
-    padding: 14px 18px;
-  }
+@media (max-width: 560px) {
+  .wordmark { font-size: 25px; letter-spacing: 0.12em; }
+  .hero h1 { font-size: clamp(52px, 14vw, 70px); }
+  .hero-copy { font-size: 14px; }
+  .btn { font-size: 10px; min-height: 49px; padding: 0 20px; }
 }
   </style>
 </head>
