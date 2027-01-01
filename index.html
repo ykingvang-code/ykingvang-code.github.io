@@ -1,86 +1,204 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="HOSVIRA — premium hotel linen, towels and hospitality textile solutions.">
-  <title>HOSVIRA | International Hospitality Sourcing</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOSVIRA | Premium Hotel Textiles</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#" aria-label="HOSVIRA home">
-      <span class="brand-word">HOSVIRA<sup>®</sup><i class="brand-swoosh"></i></span>
-      <span class="brand-divider"></span>
-      <span class="brand-tag">INTERNATIONAL<br>HOSPITALITY SOURCING</span>
-    </a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav class="main-nav" aria-label="Main navigation">
-      <a class="active" href="#home">Home</a>
-      <a href="#products">Products <span class="chevron">⌄</span></a>
-      <a href="#solutions">Solutions <span class="chevron">⌄</span></a>
-      <a href="#about">About Us</a>
-      <a href="#contact">Contact</a>
-      <button class="search-button" aria-label="Search">⌕</button>
-      <button class="language-button" aria-label="Language">◎ <span>EN</span>⌄</button>
-    </nav>
-  </header>
+    <!-- 导航栏 -->
+    <header class="navbar">
+        <div class="container nav-wrap">
+            <div class="logo">HOSVIRA <span>INTERNATIONAL HOSPITALITY SOURCING</span></div>
+            <nav class="nav-menu">
+                <a href="#">Home</a>
+                <a href="#">Products</a>
+                <a href="#">Solutions</a>
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+            </nav>
+        </div>
+    </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-shade"></div>
-      <div class="hero-copy">
-        <div class="eyebrow">PREMIUM HOTEL TEXTILES <span></span></div>
-        <h1>Elevate Your<br>Guest Experience</h1>
-        <p>Complete hospitality textile solutions for<br class="desktop-break"> hotels, resorts and serviced apartments.</p>
-        <a class="gold-button" href="#products">Explore Our Products <b>→</b></a>
-        <div class="hero-dots" aria-label="Slide 1 of 3"><i class="selected"></i><i></i><i></i></div>
-      </div>
+    <!-- Hero 大图横幅 -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="tag">PREMIUM HOTEL TEXTILES</p>
+            <h1>Elevate Your Guest Experience</h1>
+            <p>Complete hospitality textile solutions for hotels, resorts and serviced apartments.</p>
+            <button class="btn-gold">Explore Our Products →</button>
+        </div>
+        <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
     </section>
 
-    <section class="benefits" id="solutions" aria-label="HOSVIRA advantages">
-      <div class="benefit"><span class="line-icon">◇</span><span>Hotel Grade Quality</span></div>
-      <div class="benefit"><span class="line-icon leaf">♧</span><span>Soft &amp; Comfortable</span></div>
-      <div class="benefit"><span class="line-icon shield">♢</span><span>Durable &amp; Long-lasting</span></div>
-      <div class="benefit"><span class="line-icon building">♙</span><span>For Hotels &amp; Resorts</span></div>
-      <div class="benefit"><span class="line-icon hands">♧</span><span>OEM / ODM Service</span></div>
+    <!-- 优势栏 -->
+    <section class="features container">
+        <div class="feature-item">Hotel Grade Quality</div>
+        <div class="feature-item">Soft & Comfortable</div>
+        <div class="feature-item">Durable & Long-lasting</div>
+        <div class="feature-item">For Hotels & Resorts</div>
+        <div class="feature-item">OEM / ODM Service</div>
     </section>
 
-    <section class="categories" id="products">
-      <div class="section-title"><span></span><h2>Our Product Categories</h2><span></span></div>
-      <div class="category-grid">
-        <a class="category-card" href="#hotel-bedding">
-          <img src="assets/hotel-bedding.jpg" alt="Luxury hotel bedding">
-          <div class="card-label"><span class="card-icon">▱</span><span>Hotel Bedding</span><b>›</b></div>
-        </a>
-        <a class="category-card" href="#hotel-towels">
-          <img src="assets/hotel-towels.jpg" alt="Premium hotel towels">
-          <div class="card-label"><span class="card-icon">▤</span><span>Hotel Towels</span><b>›</b></div>
-        </a>
-        <a class="category-card" href="#bathrobes">
-          <img src="assets/bathrobes.jpg" alt="White hotel bathrobe">
-          <div class="card-label"><span class="card-icon">♧</span><span>Bathrobes</span><b>›</b></div>
-        </a>
-        <a class="category-card" href="#slippers">
-          <img src="assets/slippers.jpg" alt="Hotel slippers">
-          <div class="card-label"><span class="card-icon">♧</span><span>Slippers</span><b>›</b></div>
-        </a>
-        <a class="category-card" href="#bath-mats">
-          <img src="assets/bath-mats.jpg" alt="Hotel bath mat">
-          <div class="card-label"><span class="card-icon">▭</span><span>Bath Mats</span><b>›</b></div>
-        </a>
-      </div>
+    <!-- 产品分类 -->
+    <section class="product-section container">
+        <h2>Our Product Categories</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="assets/images/bedding.jpg" alt="Hotel Bedding">
+                <p>Hotel Bedding</p>
+            </div>
+            <div class="product-card">
+                <img src="assets/images/towels.jpg" alt="Hotel Towels">
+                <p>Hotel Towels</p>
+            </div>
+            <div class="product-card">
+                <img src="assets/images/bathrobe.jpg" alt="Bathrobes">
+                <p>Bathrobes</p>
+            </div>
+            <div class="product-card">
+                <img src="assets/images/slippers.jpg" alt="Slippers">
+                <p>Slippers</p>
+            </div>
+            <div class="product-card">
+                <img src="assets/images/bathmat.jpg" alt="Bath Mats">
+                <p>Bath Mats</p>
+            </div>
+        </div>
     </section>
-  </main>
 
-  <footer id="contact">
-    <div class="footer-brand">HOSVIRA<sup>®</sup></div>
-    <p>INTERNATIONAL HOSPITALITY SOURCING</p>
-    <span>Hotel Linen&nbsp; | &nbsp;Towels&nbsp; | &nbsp;Hospitality Supplies</span>
-  </footer>
-  <script src="script.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+:root {
+    --dark-navy: #081835;
+    --gold: #d4af37;
+    --white: #ffffff;
+}
+.container {
+    width: 90%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+.navbar {
+    background-color: var(--dark-navy);
+    color: var(--white);
+    padding: 16px 0;
+}
+.nav-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+.logo span {
+    font-size: 12px;
+    display: block;
+    letter-spacing: 1px;
+}
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 24px;
+}
+.hero {
+    height: 85vh;
+    background: linear-gradient(rgba(8, 24, 53, 0.75), rgba(8, 24, 53, 0.75)), url("../assets/images/hero-bed.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 5%;
+    position: relative;
+}
+.hero-content .tag {
+    color: var(--gold);
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+.hero-content h1 {
+    font-size: 56px;
+    margin-bottom: 16px;
+}
+.btn-gold {
+    background: var(--gold);
+    color: #000;
+    padding: 12px 24px;
+    border: none;
+    font-weight: bold;
+    margin-top: 20px;
+    cursor: pointer;
+}
+.dots {
+    position: absolute;
+    bottom: 30px;
+    left: 5%;
+}
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #888;
+    display: inline-block;
+    margin: 0 4px;
+}
+.dot.active {
+    background: var(--gold);
+}
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 0;
+    text-align: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.product-section {
+    padding: 60px 0;
+    text-align: center;
+}
+.product-section h2 {
+    font-size: 32px;
+    margin-bottom: 36px;
+}
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+.product-card {
+    border: 1px solid #eee;
+    overflow: hidden;
+}
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.product-card p {
+    padding: 12px;
+    background: var(--dark-navy);
+    color: white;
+}
+const dots = document.querySelectorAll('.dot');
+dots.forEach((dot, idx) => {
+  dot.onclick = () => {
+    dots.forEach(d => d.classList.remove('active'));
+    dot.classList.add('active');
+  }
+})
