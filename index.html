@@ -1,204 +1,542 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HOSVIRA | Premium Hotel Textiles</title>
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-    <!-- 导航栏 -->
-    <header class="navbar">
-        <div class="container nav-wrap">
-            <div class="logo">HOSVIRA <span>INTERNATIONAL HOSPITALITY SOURCING</span></div>
-            <nav class="nav-menu">
-                <a href="#">Home</a>
-                <a href="#">Products</a>
-                <a href="#">Solutions</a>
-                <a href="#">About Us</a>
-                <a href="#">Contact</a>
-            </nav>
-        </div>
-    </header>
 
-    <!-- Hero 大图横幅 -->
-    <section class="hero">
-        <div class="hero-content">
-            <p class="tag">PREMIUM HOTEL TEXTILES</p>
-            <h1>Elevate Your Guest Experience</h1>
-            <p>Complete hospitality textile solutions for hotels, resorts and serviced apartments.</p>
-            <button class="btn-gold">Explore Our Products →</button>
-        </div>
-        <div class="dots">
-            <span class="dot active"></span>
-            <span class="dot"></span>
-            <span class="dot"></span>
-        </div>
-    </section>
+PROJECT: HOSVIRA — INTERNATIONAL HOSPITALITY SOURCING
 
-    <!-- 优势栏 -->
-    <section class="features container">
-        <div class="feature-item">Hotel Grade Quality</div>
-        <div class="feature-item">Soft & Comfortable</div>
-        <div class="feature-item">Durable & Long-lasting</div>
-        <div class="feature-item">For Hotels & Resorts</div>
-        <div class="feature-item">OEM / ODM Service</div>
-    </section>
+ROLE:
+Act as a senior frontend developer, luxury brand web designer,
+UI/UX architect and motion design specialist.
 
-    <!-- 产品分类 -->
-    <section class="product-section container">
-        <h2>Our Product Categories</h2>
-        <div class="product-grid">
-            <div class="product-card">
-                <img src="assets/images/bedding.jpg" alt="Hotel Bedding">
-                <p>Hotel Bedding</p>
-            </div>
-            <div class="product-card">
-                <img src="assets/images/towels.jpg" alt="Hotel Towels">
-                <p>Hotel Towels</p>
-            </div>
-            <div class="product-card">
-                <img src="assets/images/bathrobe.jpg" alt="Bathrobes">
-                <p>Bathrobes</p>
-            </div>
-            <div class="product-card">
-                <img src="assets/images/slippers.jpg" alt="Slippers">
-                <p>Slippers</p>
-            </div>
-            <div class="product-card">
-                <img src="assets/images/bathmat.jpg" alt="Bath Mats">
-                <p>Bath Mats</p>
-            </div>
-        </div>
-    </section>
+PROJECT OBJECTIVE:
+Build a premium, responsive, production-quality corporate
+website for HOSVIRA, an international hospitality sourcing
+brand specializing in hotel textiles and hospitality supplies.
 
-    <script src="js/script.js"></script>
-</body>
-</html>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: "Segoe UI", sans-serif;
-}
-:root {
-    --dark-navy: #081835;
-    --gold: #d4af37;
-    --white: #ffffff;
-}
-.container {
-    width: 90%;
-    max-width: 1400px;
-    margin: 0 auto;
-}
-.navbar {
-    background-color: var(--dark-navy);
-    color: var(--white);
-    padding: 16px 0;
-}
-.nav-wrap {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-.logo {
-    font-size: 24px;
-    font-weight: bold;
-}
-.logo span {
-    font-size: 12px;
-    display: block;
-    letter-spacing: 1px;
-}
-.nav-menu a {
-    color: white;
-    text-decoration: none;
-    margin-left: 24px;
-}
-.hero {
-    height: 85vh;
-    background: linear-gradient(rgba(8, 24, 53, 0.75), rgba(8, 24, 53, 0.75)), url("../assets/images/hero-bed.jpg");
-    background-size: cover;
-    background-position: center;
-    color: white;
-    display: flex;
-    align-items: center;
-    padding: 0 5%;
-    position: relative;
-}
-.hero-content .tag {
-    color: var(--gold);
-    letter-spacing: 2px;
-    margin-bottom: 8px;
-}
-.hero-content h1 {
-    font-size: 56px;
-    margin-bottom: 16px;
-}
-.btn-gold {
-    background: var(--gold);
-    color: #000;
-    padding: 12px 24px;
-    border: none;
-    font-weight: bold;
-    margin-top: 20px;
-    cursor: pointer;
-}
-.dots {
-    position: absolute;
-    bottom: 30px;
-    left: 5%;
-}
-.dot {
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    background: #888;
-    display: inline-block;
-    margin: 0 4px;
-}
-.dot.active {
-    background: var(--gold);
-}
-.features {
-    display: flex;
-    justify-content: space-around;
-    padding: 30px 0;
-    text-align: center;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-.product-section {
-    padding: 60px 0;
-    text-align: center;
-}
-.product-section h2 {
-    font-size: 32px;
-    margin-bottom: 36px;
-}
-.product-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
-}
-.product-card {
-    border: 1px solid #eee;
-    overflow: hidden;
-}
-.product-card img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-}
-.product-card p {
-    padding: 12px;
-    background: var(--dark-navy);
-    color: white;
-}
-const dots = document.querySelectorAll('.dot');
-dots.forEach((dot, idx) => {
-  dot.onclick = () => {
-    dots.forEach(d => d.classList.remove('active'));
-    dot.classList.add('active');
-  }
-})
+IMPORTANT:
+Use the uploaded HOSVIRA homepage screenshot as the
+PRIMARY VISUAL REFERENCE.
+
+The objective is to reproduce the reference as closely
+as technically possible.
+
+Do not create a generic ecommerce template.
+Do not redesign the brand.
+Do not change the visual identity.
+Do not invent a different logo.
+
+==================================================
+1. BRAND IDENTITY
+==================================================
+
+Official Brand Name: HOSVIRA®
+
+Brand Positioning:
+INTERNATIONAL HOSPITALITY SOURCING
+
+Business Categories:
+- Hotel Bedding
+- Hotel Towels
+- Bathrobes
+- Hotel Slippers
+- Bath Mats
+- Hospitality Supplies
+
+Brand Personality:
+- Luxury
+- Elegant
+- Professional
+- International
+- Minimalist
+- Premium hospitality
+
+COLOR PALETTE:
+
+Primary Navy:
+#06142F
+
+Deep Navy:
+#030D22
+
+Champagne Gold:
+#D8B45A
+
+Luxury Gold:
+#B18A36
+
+Ivory White:
+#F7F4EE
+
+Pure White:
+#FFFFFF
+
+Text Dark:
+#10182C
+
+Maintain these colors consistently throughout
+the entire website.
+
+==================================================
+2. TYPOGRAPHY
+==================================================
+
+Use a refined luxury typography system.
+
+Main Headings:
+Playfair Display
+
+Navigation and Body:
+DM Sans
+
+Brand Logo:
+Use the original HOSVIRA logo asset.
+Never recreate the logo using ordinary text.
+
+Typography requirements:
+
+- Large editorial serif headings.
+- Elegant italic hero headline.
+- Wide letter spacing for uppercase labels.
+- Clean navigation typography.
+- Consistent font weights.
+- Carefully controlled line heights.
+- No random font substitutions.
+
+Use responsive typography with clamp().
+
+Preserve the relative typography proportions
+of the reference screenshot.
+
+==================================================
+3. HEADER / NAVIGATION
+==================================================
+
+Create a premium horizontal navigation bar.
+
+Background:
+Deep Navy #030D22.
+
+Layout:
+
+LEFT:
+Original HOSVIRA logo.
+
+Place a thin vertical champagne-gold divider
+after the logo.
+
+Next to it display:
+
+INTERNATIONAL
+HOSPITALITY SOURCING
+
+RIGHT:
+
+Home
+Products
+Solutions
+About Us
+Contact
+
+Search icon
+Globe / Language selector
+
+Requirements:
+
+- Header height approximately 82px on desktop.
+- Logo must preserve its original proportions.
+- Navigation evenly spaced.
+- White navigation text.
+- Gold active-page underline.
+- Gold hover effects.
+- Products dropdown menu.
+- Solutions dropdown menu.
+- Functional mobile navigation.
+- Sticky header on scroll.
+- Smooth transitions.
+
+==================================================
+4. HERO SECTION
+==================================================
+
+This is the most important visual section.
+
+Reproduce the supplied reference image.
+
+Desktop layout:
+Full-width hero section.
+
+Target height:
+Approximately 478px at a 1536px viewport width.
+
+Background:
+Use the supplied luxury HOSVIRA hotel bedroom
+photograph as the main hero image.
+
+Image requirements:
+- Ivory hotel bedding.
+- Deep navy decorative fabric.
+- Champagne-gold piping.
+- Original HOSVIRA embroidery.
+- Luxury hotel interior.
+- Warm lighting.
+- Premium photography.
+
+Image must cover the entire hero section.
+
+Use:
+background-size: cover;
+background-position: center;
+
+Add a carefully controlled dark navy gradient
+on the LEFT side only to ensure text readability.
+
+LEFT CONTENT:
+
+Small uppercase gold label:
+
+PREMIUM HOTEL TEXTILES
+
+Main headline:
+
+Elevate Your
+Guest Experience
+
+Use a large elegant italic serif font.
+
+Description:
+
+Complete hospitality textile solutions for
+hotels, resorts and serviced apartments.
+
+CTA:
+
+Explore Our Products →
+
+Button appearance:
+- Gold background.
+- Dark navy text.
+- Rectangular shape.
+- Elegant hover animation.
+- Subtle arrow movement.
+
+Add three small carousel indicators
+at the bottom-left of the hero.
+
+Implement functional hero slide navigation.
+
+==================================================
+5. BRAND ADVANTAGES STRIP
+==================================================
+
+Place a full-width white strip directly
+under the hero section.
+
+Display five equally spaced features.
+
+1. Hotel Grade Quality
+2. Soft & Comfortable
+3. Durable & Long-lasting
+4. For Hotels & Resorts
+5. OEM / ODM Service
+
+Each feature must include:
+
+- Elegant gold line icon.
+- Dark navy text.
+- Thin vertical separator.
+- Consistent horizontal alignment.
+
+Use Lucide icons or custom SVG icons.
+
+No oversized icons.
+
+==================================================
+6. PRODUCT CATEGORIES
+==================================================
+
+Background:
+Ivory white.
+
+Section heading:
+
+Our Product Categories
+
+Use centered Playfair Display typography.
+
+Add thin champagne-gold decorative lines
+on both sides of the heading.
+
+Display five equal-width product cards.
+
+CARD 1:
+Hotel Bedding
+
+Image:
+Luxury ivory hotel bedding with HOSVIRA branding.
+
+CARD 2:
+Hotel Towels
+
+Image:
+Premium white hotel towels with embroidered logo.
+
+CARD 3:
+Bathrobes
+
+Image:
+White luxury hotel bathrobe with navy details.
+
+CARD 4:
+Slippers
+
+Image:
+Premium white hotel slippers with navy trim.
+
+CARD 5:
+Bath Mats
+
+Image:
+Luxury white hotel bath mat with HOSVIRA branding.
+
+CARD DESIGN:
+
+- Equal card widths.
+- Consistent image heights.
+- High-quality photography.
+- Navy bottom information bar.
+- Gold line icons.
+- White category names.
+- Gold right-arrow indicators.
+
+Hover behavior:
+
+- Slight image zoom.
+- Smooth transition.
+- Gold arrow movement.
+- Subtle visual elevation.
+
+Each category must link to its own
+product category page.
+
+==================================================
+7. ADDITIONAL WEBSITE SECTIONS
+==================================================
+
+After the reference-matched homepage sections,
+build the following professional content.
+
+A. ABOUT HOSVIRA
+
+Title:
+A Trusted Partner in Hospitality Sourcing
+
+Introduce the HOSVIRA brand, its sourcing
+capabilities, quality standards and commitment
+to hospitality customers.
+
+B. OUR SOLUTIONS
+
+Create sections for:
+
+- Hotels & Resorts
+- Serviced Apartments
+- Hospitality Procurement
+- OEM / ODM Manufacturing
+
+C. QUALITY & SOURCING
+
+Explain:
+
+- Product selection.
+- Material specifications.
+- Quality inspection.
+- Customization.
+- Packaging.
+- International sourcing.
+
+D. CONTACT SECTION
+
+Include a professional B2B inquiry form.
+
+Fields:
+
+- Full Name
+- Company Name
+- Business Email
+- Country
+- Product Interest
+- Estimated Quantity
+- Message
+
+Submit button:
+
+Send Inquiry
+
+Implement form validation and clear feedback.
+
+==================================================
+8. FOOTER
+==================================================
+
+Create a premium deep navy footer.
+
+Include:
+
+HOSVIRA®
+
+INTERNATIONAL HOSPITALITY SOURCING
+
+Navigation:
+Home
+Products
+Solutions
+About Us
+Contact
+
+Product Categories:
+Hotel Bedding
+Hotel Towels
+Bathrobes
+Slippers
+Bath Mats
+
+Include:
+
+- Business email placeholder.
+- WhatsApp contact placeholder.
+- Social media links.
+- Copyright information.
+- Privacy Policy.
+- Terms & Conditions.
+
+Use elegant gold separators
+and restrained decorative details.
+
+==================================================
+9. ANIMATIONS AND INTERACTIONS
+==================================================
+
+Use professional, restrained motion design.
+
+Required:
+
+- Smooth scrolling.
+- Sticky navigation.
+- Dropdown transitions.
+- Hero carousel.
+- Subtle fade-in on scroll.
+- Product image hover zoom.
+- Button hover transitions.
+- Gold underline animations.
+- Mobile menu transitions.
+
+Avoid:
+- Excessive animation.
+- Flashing effects.
+- Distracting movement.
+- Unnecessary bouncing.
+- Heavy animation libraries.
+
+Use CSS transitions and Intersection Observer
+where appropriate.
+
+==================================================
+10. TECHNICAL REQUIREMENTS
+==================================================
+
+Technology:
+
+- HTML5
+- CSS3
+- JavaScript
+- Responsive design
+- Semantic HTML
+- Accessible navigation
+
+Use a clean project structure:
+
+hosvira-website/
+|
+|-- index.html
+|-- style.css
+|-- script.js
+|
+|-- assets/
+|   |-- logo.svg
+|   |-- hero-bedroom.jpg
+|   |-- hotel-bedding.jpg
+|   |-- hotel-towels.jpg
+|   |-- bathrobes.jpg
+|   |-- slippers.jpg
+|   |-- bath-mats.jpg
+|
+|-- pages/
+|   |-- products.html
+|   |-- solutions.html
+|   |-- about.html
+|   |-- contact.html
+|
+|-- README.md
+
+Do not use broken image paths.
+
+Use local assets whenever possible.
+
+All images must have meaningful alt attributes.
+
+Use lazy loading for images below the fold.
+
+Make the website responsive on:
+
+- Desktop
+- Laptop
+- Tablet
+- Mobile
+
+==================================================
+11. QUALITY CONTROL — MANDATORY
+==================================================
+
+Before declaring the project complete:
+
+1. Verify every image path.
+2. Verify that CSS loads correctly.
+3. Verify that JavaScript executes correctly.
+4. Check every navigation link.
+5. Check every dropdown.
+6. Check all buttons.
+7. Check the mobile menu.
+8. Check the hero carousel.
+9. Check responsive layouts.
+10. Check typography consistency.
+11. Check all section spacing.
+12. Check image cropping and positioning.
+13. Check footer alignment.
+14. Check browser console for errors.
+15. Check that no horizontal overflow exists.
+
+Run the website locally and inspect
+the actual rendered result.
+
+Do not declare completion based only
+on successfully generating source code.
+
+DELIVERY:
+
+Provide:
+
+- Complete source code.
+- All required image assets.
+- Functional navigation.
+- Responsive layout.
+- README with installation instructions.
+- Final desktop screenshot.
+- Final mobile screenshot.
+
+FINAL DESIGN RULE:
+
+The uploaded HOSVIRA reference image is
+the visual authority.
+
+Preserve its navy, ivory and champagne-gold
+identity, original logo, luxury photography,
+layout hierarchy, spacing and typography.
+
+Build a real website, not a static screenshot.
